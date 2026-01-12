@@ -1,0 +1,9 @@
+{
+  "properties": [
+    {
+      "name": "app.cors.allowed-origins",
+      "type": "java.lang.String",
+      "description": "Orígenes permitidos para CORS. Separe múltiples orígenes con comas. Ej: http://localhost:3000,https://mi-frontend.vercel.app"
+    }
+  ]
+}
