@@ -16,6 +16,7 @@ import java.util.List;
 @RestController
 @RequestMapping("/api/books")
 @RequiredArgsConstructor
+@CrossOrigin(origins = "https://biblioteca-online-ivory.vercel.app")
 public class BookController {
     
     private final BookService bookService;
